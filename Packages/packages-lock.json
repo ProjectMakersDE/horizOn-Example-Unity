@@ -1,13 +1,13 @@
 {
   "dependencies": {
     "com.projectmakers.horizon": {
-      "version": "https://github.com/ProjectMakersDE/horizOn-SDK-Unity.git#v1.18.1",
+      "version": "https://github.com/ProjectMakersDE/horizOn-SDK-Unity.git#v1.19.0",
       "depth": 0,
       "source": "git",
       "dependencies": {
         "com.unity.ugui": "2.0.0"
       },
-      "hash": "ef3818d2a3cc6e16fc84bd15a50911d5714b8862"
+      "hash": "a7295658800d59882422f908f3495b55f126f98b"
     },
     "com.unity.2d.sprite": {
       "version": "1.0.0",
